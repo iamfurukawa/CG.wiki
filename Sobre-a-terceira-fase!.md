@@ -27,4 +27,5 @@ Nesta fase foram apenas adicionadas o phong e 6 curvas de bezier, já que na fas
 
 1. Quando o barco chega perto ou vai muito para os lados o dragão some! D:
 2. O barco não rotaciona quando é movimentado :(
+
 _Isso será corrigido nas próximas fases_
