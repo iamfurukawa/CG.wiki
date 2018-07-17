@@ -19,6 +19,14 @@ Bibliotecas:
 
 Nesta fase foram apenas adicionadas o phong e 6 curvas de bezier, já que na fase passada foram adicionados a segunda camera e mais objetos que o necessário.
 
+Como mencionado na fase anterior, as duas diferentes câmeras podem ser acessadas apertando '1' ou '2' no teclado, sendo que '1' acessa a câmera com visão em terceira pessoa e '2' acessa a câmera com visão de cima.
+
+Os quatro objetos presentes na cena no momento são: uma montanha, um dragão, e dois barcos, sendo que um deles é controlado diretamente pelo jogador e o outro se movimenta a partir de movimentos descritos no código (6 curvas de bezier).
+
+O objeto escolhido para aplicar o shader phong foi a montanha. Até o momento, não há nenhuma textura aplicada na montanha.
+
+O objeto escolhido para realizar as 6 curvas de bezier definidas foi o segundo barco.
+
 # Foi feito algo a mais que o requisitado?
 
 **Não! :(**
