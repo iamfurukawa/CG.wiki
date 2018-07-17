@@ -10,7 +10,7 @@ Até o momento, o jogo consiste de uma cena, que contém:
 * A skybox, com um sol no horizonte e iluminação ambiente;
 * Um barco controlado pelo jogador (barco 1). Para a movimentação, utilize as teclas W/A/S/D;
 * Duas câmeras para a visualização da cena. A primeira câmera apresenta uma visão em terceira pessoa do barco 1, enquanto a segunda câmera apresenta uma visão de cima do barco 1. Para alterar entre a primeira e a segunda câmera, aperte as teclas 1 e 2, respectivamente;
-* Um barco que realiza movimentos pré-cálculados, no caso, as curvas de bezier (barco 2).
+* Um barco que realiza movimentos pré-cálculados, no caso, as curvas de bezier (barco 2);
 * Uma montanha;
 * Um dragão (estático);
 * Uma bússola, exibida no canto inferior esquerdo da tela. Note que o norte da bússola sempre aponta para o barco 2.
