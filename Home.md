@@ -5,4 +5,4 @@ Para facilitar as coisas!
 3. [Sobre a primeira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-primeira-fase!)
 4. [Sobre a segunda fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-segunda-fase!)
 5. [Sobre a terceira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-terceira-fase!)
-5. [Próximas fases...](https://github.com/iamfurukawa/CG/wiki/Em-Construção!)
+6. [Próximas fases...](https://github.com/iamfurukawa/CG/wiki/Em-Construção!)
