@@ -15,6 +15,8 @@ Até o momento, o jogo consiste de uma cena, que contém:
 * Um dragão (estático);
 * Uma bússola, exibida no canto inferior esquerdo da tela. Note que o norte da bússola sempre aponta para o barco 2.
 
+
+
 Para obter informações mais detalhadas sobre o desenvolvimento do projeto, acesse as páginas das fases na wiki.
 
 Para saber como rodar o Game of Boat, acesse a página "Instalação e Execução!" na wiki. 
