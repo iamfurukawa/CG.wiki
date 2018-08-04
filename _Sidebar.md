@@ -4,4 +4,4 @@
   * [Sobre a primeira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-primeira-fase!)
   * [Sobre a segunda fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-segunda-fase!)
   * [Sobre a terceira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-terceira-fase!)
-    * [Próximas fases...](https://github.com/iamfurukawa/CG/wiki/Em-Construção!)
+  * [Sobre a fase final!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-fase-final!)
