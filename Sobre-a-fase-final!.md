@@ -44,5 +44,6 @@ Nesta fase, para cumprir todos os requisitos básicos do projeto, no nosso caso,
 2. Uma textura foi aplicada no vulcão. Agora ele parece mais ameaçador (e realmente é!);
 3. Foi adicionada uma nova câmera, exibindo a área com o chão texturizado, onde você pode observar o Shrek dançando e o dragão. Para acessá-la, basta apertar '0';
 4. Detecção de colisão entre o barco 1 (barco do jogador) e o barco 2 (barco inimigo);
-5. Agora é possível verificar o tempo restante e a pontuação no novo elemento da User Interface, exibido no canto superior esquerdo da tela;
-6. Incluímos músicas no jogo, incluindo música padrão, de vitória, de derrota e a música tocada na nova câmera.
+5. O jogo agora possui uma tela inicial que exibe os controles e informações sobre o jogo e o seu objetivo, além de possuir um botão para iniciar o jogo;
+6. Agora é possível verificar o tempo restante e a pontuação no novo elemento da User Interface, exibido no canto superior esquerdo da tela;
+7. Incluímos músicas no jogo, incluindo música padrão, de vitória, de derrota e a música tocada na nova câmera.
