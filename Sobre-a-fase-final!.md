@@ -40,7 +40,7 @@ Nesta fase, para cumprir todos os requisitos básicos do projeto, no nosso caso,
 # Foi feito algo a mais que o requisitado?
 **Sim! :D**
 
-1. Adicionamos um objetivo ao jogo, e vários requisitos extras foram incluídos exatamente por isso. Por isso, para obter detalhes sobre o objetivo e como jogar, visite a página "[Como executar e jogar!](https://github.com/iamfurukawa/CG/wiki/Como-executar-e-jogar!)";
+1. Adicionamos um objetivo ao jogo. Para obter detalhes sobre o objetivo e como jogar, visite a página "[Como executar e jogar!](https://github.com/iamfurukawa/CG/wiki/Como-executar-e-jogar!)";
 2. Uma textura foi aplicada no vulcão. Agora ele parece mais ameaçador (e realmente é!);
 3. Foi adicionada uma nova câmera, exibindo a área com o chão texturizado, onde você pode observar o Shrek dançando e o dragão. Para acessá-la, basta apertar '0';
 4. Detecção de colisão entre o barco 1 (barco do jogador) e o barco 2 (barco inimigo);
