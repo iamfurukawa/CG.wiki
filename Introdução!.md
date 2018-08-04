@@ -1,22 +1,44 @@
-# Introdução!
+## Introdução
 
-Bem vindo ao repositório do trabalho de Computação Gráfica Game of Boat!
-Aqui estarão contidos os arquivos do projeto, que será realizado durante o semestre.
+Bem vindo ao repositório do trabalho de Computação Gráfica "Game of Boat"!
 
-Informações sobre o projeto:
 
-Até o momento, o jogo consiste de uma cena, que contém:
+Nesta seção serão fornecidas algumas informações básicas sobre o projeto, como uma descrição sobre os elementos do jogo e o seu objetivo.
+
+## Informações sobre o projeto:
+
+O jogo contém os seguintes objetos na cena:
 * O oceano, que é considerado o "chão" da cena;
 * A skybox, com um sol no horizonte e iluminação ambiente;
-* Um barco controlado pelo jogador (barco 1). Para a movimentação, utilize as teclas W/A/S/D;
-* Duas câmeras para a visualização da cena. A primeira câmera apresenta uma visão em terceira pessoa do barco 1, enquanto a segunda câmera apresenta uma visão de cima do barco 1. Para alterar entre a primeira e a segunda câmera, aperte as teclas 1 e 2, respectivamente;
-* Um barco que realiza movimentos pré-cálculados, no caso, as curvas de bezier (barco 2);
-* Uma montanha;
+* Um barco controlado pelo jogador (barco 1);
+* Um barco que realiza movimentos pré-calculados, no caso, as curvas de bézier (barco 2);
+* Um vulcão (com tonalização phong);
 * Um dragão (estático);
-* Uma bússola, exibida no canto inferior esquerdo da tela. Note que o norte da bússola sempre aponta para o barco 2.
+* O Shrek (animado);
+* Uma bússola, exibida no canto inferior esquerdo da tela. Note que o norte da bússola sempre aponta para o barco 2;
+* Três câmeras diferentes:
+  * A primeira câmera apresenta uma visão em terceira pessoa do barco 1
+  * A segunda câmera apresenta uma visão de cima do barco 1;
+  * A terceira câmera mostra uma visão de outra cena que possui o modelo animado do Shrek e o dragão.
+<html><br></html>
 
-# 
+Além dos objetos, foram inseridos alguns outros elementos no jogo, tais como:
+* Músicas;
+* Tela de início do jogo, que explica o objetivo e os controles, além de possuir um botão para iniciar o jogo;
+* User Interface (UI):
+  * No canto esquerdo inferior, é exibida bússola;
+  * No canto esquerdo superior, é exibido o tempo restante e a pontuação.
 
-Para obter informações mais detalhadas sobre o desenvolvimento do projeto, acesse as páginas das fases na wiki.
+## Objetivo do Jogo
+O objetivo do jogo é controlar o barco 1 e colidir 10 vezes com o barco 2 em, no máximo, 1 minuto. Cada vez que a colisão ocorrer, o barco 2 irá sumir e reaparecer em outra localização aleatória, continuando seu movimento. Como dito anteriormente, o norte da bússola aponta para o barco 2, tornando ela essencial para conseguir localizar o barco 2 durante a jogo.
 
-Para saber como rodar o Game of Boat, acesse a página "Instalação e Execução!" na wiki. 
+
+
+Ao atingir o número de colisões necessárias (ou mais) dentro do tempo limite, o jogador vence. Caso o tempo se esgote ou o barco 1 chegue muito perto do vulcão, o jogador perde.
+
+
+## Outras informações
+Para obter informações mais detalhadas sobre o desenvolvimento do projeto, acesse as páginas das [fases](https://github.com/iamfurukawa/CG/wiki/Sobre-a-primeira-fase!) na wiki.
+
+
+Para saber como executar e jogar o Game of Boat, acesse a página "[Como executar e jogar!](https://github.com/iamfurukawa/CG/wiki/Instalação-e-Execução!)" na wiki.
