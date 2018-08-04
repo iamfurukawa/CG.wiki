@@ -8,13 +8,14 @@ Nesta seção serão fornecidas algumas informações básicas sobre o projeto, 
 ## Informações sobre o projeto:
 
 O jogo contém os seguintes objetos na cena:
-* O oceano, que é considerado o "chão" da cena;
+* O oceano, que é considerado o "chão" do jogo;
 * A skybox, com um sol no horizonte e iluminação ambiente;
 * Um barco controlado pelo jogador (barco 1);
-* Um barco que realiza movimentos pré-calculados, no caso, as curvas de bézier (barco 2);
-* Um vulcão (com tonalização phong);
+* Um barco inimigo que realiza movimentos pré-calculados, no caso, as curvas de bézier (barco 2);
+* Um vulcão (com tonalização phong e textura);
 * Um dragão (estático);
-* O Shrek (animado);
+* O Shrek (objeto articulado animado);
+* Um chão com grama (objeto simples com textura) para o Shrek e o dragão;
 * Uma bússola, exibida no canto inferior esquerdo da tela. Note que o norte da bússola sempre aponta para o barco 2;
 * Três câmeras diferentes:
   * A primeira câmera apresenta uma visão em terceira pessoa do barco 1
@@ -30,8 +31,11 @@ Além dos objetos, foram inseridos alguns outros elementos no jogo, tais como:
   * No canto esquerdo superior, é exibido o tempo restante e a pontuação.
 
 ## Objetivo do Jogo
-O objetivo do jogo é controlar o barco 1 e colidir 10 vezes com o barco 2 em, no máximo, 1 minuto. Cada vez que a colisão ocorrer, o barco 2 irá sumir e reaparecer em outra localização aleatória, continuando seu movimento. Como dito anteriormente, o norte da bússola aponta para o barco 2, tornando ela essencial para conseguir localizar o barco 2 durante a jogo.
+O objetivo do jogo é controlar o barco 1 e colidir 10 vezes com o barco 2 em, no máximo, 1 minuto. 
 
+Cada vez que a colisão ocorrer, o barco 2 irá sumir e reaparecer em outra localização aleatória, continuando seu movimento. 
+
+Como dito anteriormente, o norte da bússola aponta para o barco 2, tornando ela essencial para conseguir localizar o barco 2 durante a jogo.
 
 
 Ao atingir o número de colisões necessárias (ou mais) dentro do tempo limite, o jogador vence. Caso o tempo se esgote ou o barco 1 chegue muito perto do vulcão, o jogador perde.
