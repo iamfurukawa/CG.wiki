@@ -41,4 +41,4 @@ Ao atingir o número de colisões necessárias (ou mais) dentro do tempo limite,
 Para obter informações mais detalhadas sobre o desenvolvimento do projeto, acesse as páginas das [fases](https://github.com/iamfurukawa/CG/wiki/Sobre-a-primeira-fase!) na wiki.
 
 
-Para saber como executar e jogar o Game of Boat, acesse a página "[Como executar e jogar!](https://github.com/iamfurukawa/CG/wiki/Instalação-e-Execução!)" na wiki.
+Para saber como executar e jogar o Game of Boat, acesse a página "[Como executar e jogar!](https://github.com/iamfurukawa/CG/wiki/Como-executar-e-jogar!)" na wiki.
