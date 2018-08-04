@@ -1,4 +1,6 @@
 Aqui você encontrará informações detalhadas sobre cada fase do projeto.
+
+
 Clique nos links abaixo para navegar pelas fases!
 
 1. [Sobre a primeira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-primeira-fase!)
