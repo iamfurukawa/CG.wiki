@@ -35,7 +35,7 @@ O objetivo do jogo é controlar o barco 1 e colidir 10 vezes com o barco 2 em, n
 
 Cada vez que a colisão ocorrer, o barco 2 irá sumir e reaparecer em outra localização aleatória, continuando seu movimento. 
 
-Como dito anteriormente, o norte da bússola aponta para o barco 2, tornando ela essencial para conseguir localizar o barco 2 durante a jogo.
+Como dito anteriormente, o norte da bússola aponta para o barco 2, tornando ela essencial para conseguir localizar o barco 2 durante o jogo.
 
 
 Ao atingir o número de colisões necessárias (ou mais) dentro do tempo limite, o jogador vence. Caso o tempo se esgote ou o barco 1 chegue muito perto do vulcão, o jogador perde.
