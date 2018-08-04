@@ -12,7 +12,7 @@ Ou, se preferir, [clique aqui!](https://iamfurukawa.github.io/CG/)
 * Câmeras:
   * Aperte '1' para acessar a câmera padrão (visão em terceira pessoa do barco 1);
   * Aperte '2' para acessar a câmera alternativa (visão de cima do barco 1);
-  * Aperte '3' caso queira ver o Shrek mandando o passinho ao som de "**Smash Mouth - All Star**", ao lado de um dragão não muito ameaçador.
+  * Aperte '0' caso queira ver o Shrek mandando o passinho ao som de "**Smash Mouth - All Star**", ao lado de um dragão não muito ameaçador.
 
 <html> <br> </html>
 
