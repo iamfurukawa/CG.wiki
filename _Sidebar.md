@@ -1,6 +1,6 @@
   * [Home](https://github.com/iamfurukawa/CG/wiki)
   * [Introdução!](https://github.com/iamfurukawa/CG/wiki/Introdução!)
-  * [Instalação e Execução!](https://github.com/iamfurukawa/CG/wiki/Instalação-e-Execução!)
+  * [Instalação e Execução!](https://github.com/iamfurukawa/CG/wiki/Como-executar-e-jogar!)
   * [Sobre a primeira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-primeira-fase!)
   * [Sobre a segunda fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-segunda-fase!)
   * [Sobre a terceira fase!](https://github.com/iamfurukawa/CG/wiki/Sobre-a-terceira-fase!)
