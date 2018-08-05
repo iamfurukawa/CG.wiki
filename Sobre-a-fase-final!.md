@@ -1,10 +1,12 @@
 ## Atividade 4 (A4) - Entrega: 08/08
 **Requisitos básicos:**
-- Contendo pelo menos:
+
+Contendo pelo menos:
 - Dois objetos carregados de arquivos
 - Cinco objetos no total
 - Dois movimentos distintos
-- Uso de pelo menos:
+
+Uso de pelo menos:
 - Uma curva de bézier
 - Textura em algum modelo obj
 - Textura em algum objeto simples
@@ -37,7 +39,7 @@ Nesta fase, para cumprir todos os requisitos básicos do projeto, no nosso caso,
 3. Por fim, o objeto articulado escolhido foi o Shrek (modelo **.fbx** animado).
 
 # Todos os requisitos foram atendidos?
-Sim! E para mostrar isso, abaixo há uma lista indicando todos os requisitos finais e como foram cumpridos:
+Sim (Bom 99% D:)! E para mostrar isso, abaixo há uma lista indicando todos os requisitos finais e como foram cumpridos:
 
 
 * Dois objetos carregados de arquivos - o jogo possui um total de seis objetos carregados de arquivos, sendo eles:
@@ -48,17 +50,17 @@ Sim! E para mostrar isso, abaixo há uma lista indicando todos os requisitos fin
   * O Shrek;
   * A bússola;
 * Cinco objetos no total - Requisito já atendido acima;
-* Dois movimentos distintos - O barco 1 (controlado pelo jogador) move-se em todas as direções e também rotaciona para mudar o seu sentido quando se movimenta;
-* Uma curva de bézier - O barco 2 (barco inimigo) realiza o seu movimento a partir de 6 curvas de bézier definidas;
+* Dois movimentos distintos - O barco 1 (controlado pelo jogador) move-se em todas as direções e também rotaciona para mudar o seu sentido quando se movimenta. E o barco 2 que realiza 3 curvas de bézier;
+* Uma curva de bézier - O barco 2 (barco inimigo) realiza o seu movimento a partir de 3 curvas de bézier definidas;
 * Textura em algum modelo obj - Possuímos texturas nos dois barcos e no vulcão (todos são obj);
 * Textura em algum objeto simples - O chão onde o dragão e o Shrek ficam é um objeto simples com textura de grama;
-* Shader próprio com cálculo de iluminação phong - O vulcão utiliza o shader com modelo de iluminação phong;
+* Shader ~próprio~ com cálculo de iluminação phong - O vulcão utiliza o shader com modelo de iluminação phong (O 1% que falta);
 * Duas posições distintas de câmeras: Possuímos três câmeras distintas:
   * A câmera '1' mostra uma visão em terceira pessoa do barco 1;
   * A câmera '2' mostra uma visão de cima do barco 1;
   * A câmera '0' mostra a cena com o Shrek e o dragão;
 * Alguma iteração do usuário (teclado ou mouse) - O barco 1 pode ser controlado pelas teclas W/A/S/D e as câmeras podem ser alternadas apertando '1', '2' ou '0';
-* Um objeto articulado (uso de movimento relativo) - O modelo .fbx do Shrek é um objeto articulado que possui animação.
+* Um objeto articulado (uso de movimento relativo) - O modelo .fbx do Shrek é um objeto articulado que possui animação. E a bússola se rotaciona baseada na movimentação do barco 2.
 
 
 
